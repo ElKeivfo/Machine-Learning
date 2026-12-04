@@ -1,0 +1,13 @@
+Path,ActualClass,PredictedClass,FoldNumber
+Images/Student_Train/generated.photos_v3_0893133.jpg,Female,"['Images/Student_Train/k-10.jpg', 'Food', 'Food', 'Primate', 'Primate', 'Primate', 'Primate', 'Rodent', 'Rodent', 'Rodent', 'Rodent']",2.0
+Images/Student_Train/generated.photos_v3_0911990.jpg,Female,"['Images/Student_Train/k-10.jpg', 'Food', 'Food', 'Primate', 'Primate', 'Primate', 'Primate', 'Rodent', 'Rodent', 'Rodent', 'Rodent']",2.0
+Images/Student_Train/generated.photos_v3_0931444.jpg,Female,"['Images/Student_Train/k-10.jpg', 'Food', 'Food', 'Primate', 'Primate', 'Primate', 'Primate', 'Rodent', 'Rodent', 'Rodent', 'Rodent']",2.0
+Images/Student_Train/generated.photos_v3_0009761.jpg,Male,"['Images/Student_Train/k-10.jpg', 'Food', 'Food', 'Primate', 'Primate', 'Primate', 'Primate', 'Rodent', 'Rodent', 'Rodent', 'Rodent']",2.0
+Images/Student_Train/generated.photos_v3_0408730.jpg,Male,"['Images/Student_Train/k-10.jpg', 'Food', 'Food', 'Primate', 'Primate', 'Primate', 'Primate', 'Rodent', 'Rodent', 'Rodent', 'Rodent']",2.0
+Images/Student_Train/generated.photos_v3_0412166.jpg,Male,"['Images/Student_Train/k-10.jpg', 'Food', 'Food', 'Primate', 'Primate', 'Primate', 'Primate', 'Rodent', 'Rodent', 'Rodent', 'Rodent']",2.0
+Images/Student_Train/generated.photos_v3_0597911.jpg,Male,"['Images/Student_Train/k-10.jpg', 'Food', 'Food', 'Primate', 'Primate', 'Primate', 'Primate', 'Rodent', 'Rodent', 'Rodent', 'Rodent']",2.0
+Images/Student_Train/generated.photos_v3_0925105.jpg,Male,"['Images/Student_Train/k-10.jpg', 'Food', 'Food', 'Primate', 'Primate', 'Primate', 'Primate', 'Rodent', 'Rodent', 'Rodent', 'Rodent']",2.0
+avg_precision,10.0
+avg_recall,10.0
+avg_f_measure,10.0
+avg_accuracy,10.0

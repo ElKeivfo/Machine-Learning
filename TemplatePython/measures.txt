@@ -1,0 +1,3 @@
+jaccard distance
+mse
+cosine distance
